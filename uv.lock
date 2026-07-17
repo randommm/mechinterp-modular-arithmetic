@@ -8,17 +8,6 @@ supported-markers = [
     "sys_platform == 'linux'",
 ]
 
-[options]
-exclude-newer = "0001-01-01T00:00:00Z" # This has no effect and is included for backwards compatibility when using relative exclude-newer values.
-exclude-newer-span = "P7D"
-
-[options.exclude-newer-package]
-torchvision = false
-pytorch-triton-rocm = false
-triton-rocm = false
-torch = false
-torchaudio = false
-
 [manifest]
 overrides = [{ name = "torchvision", specifier = ">=0.22.0", index = "https://download.pytorch.org/whl/rocm7.2" }]
 
@@ -1261,7 +1250,7 @@ requires-dist = [
     { name = "pyqt6", specifier = ">=6.11.0" },
     { name = "pyvene", specifier = ">=0.1.8" },
     { name = "tiktoken", specifier = ">=0.12.0" },
-    { name = "torch", specifier = "==2.11.0+rocm7.2", index = "https://download.pytorch.org/whl/rocm7.2" },
+    { name = "torch", specifier = "==2.13.0", index = "https://download.pytorch.org/whl/rocm7.2" },
     { name = "torchvision", specifier = ">=0.22.0", index = "https://download.pytorch.org/whl/rocm7.2" },
     { name = "transformer-lens", git = "https://github.com/randommm/TransformerLens.git?branch=support-new" },
     { name = "transformers", specifier = ">=4.57.1" },
@@ -2300,7 +2289,7 @@ wheels = [
 
 [[package]]
 name = "torch"
-version = "2.11.0+rocm7.2"
+version = "2.13.0+rocm7.2"
 source = { registry = "https://download.pytorch.org/whl/rocm7.2" }
 dependencies = [
     { name = "filelock", marker = "sys_platform == 'linux'" },
@@ -2313,13 +2302,12 @@ dependencies = [
     { name = "typing-extensions", marker = "sys_platform == 'linux'" },
 ]
 wheels = [
-    { url = "https://download-r2.pytorch.org/whl/rocm7.2/torch-2.11.0%2Brocm7.2-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:0aea46cd17f648deb3ff590e162a6243a4825765bd0072743960efa9d4a5bc1d", upload-time = "2026-04-28T19:48:30Z" },
-    { url = "https://download-r2.pytorch.org/whl/rocm7.2/torch-2.11.0%2Brocm7.2-cp313-cp313t-manylinux_2_28_x86_64.whl", hash = "sha256:003692fc509f1af32c0aaf77eb3b5d42e82de64be5cf15a4a1b7b9f101a24a3c", upload-time = "2026-04-28T19:52:12Z" },
+    { url = "https://download-r2.pytorch.org/whl/rocm7.2/torch-2.13.0%2Brocm7.2-cp313-cp313-manylinux_2_28_x86_64.whl", upload-time = "2026-07-08T11:26:11Z" },
 ]
 
 [[package]]
 name = "torchvision"
-version = "0.26.0+rocm7.2"
+version = "0.28.0+rocm7.2"
 source = { registry = "https://download.pytorch.org/whl/rocm7.2" }
 dependencies = [
     { name = "numpy", marker = "sys_platform == 'linux'" },
@@ -2327,8 +2315,7 @@ dependencies = [
     { name = "torch", marker = "sys_platform == 'linux'" },
 ]
 wheels = [
-    { url = "https://download-r2.pytorch.org/whl/rocm7.2/torchvision-0.26.0%2Brocm7.2-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:51e9bdb4d603b61d4d26be9436ce968daef1492b138753ae610cceb4ad6b5c0c", upload-time = "2026-03-23T15:36:37Z" },
-    { url = "https://download-r2.pytorch.org/whl/rocm7.2/torchvision-0.26.0%2Brocm7.2-cp313-cp313t-manylinux_2_28_x86_64.whl", hash = "sha256:720e0c54d6384223c4678685a0522a8fca367293b646dbdf6bc5b5f804da0f49", upload-time = "2026-03-23T15:36:37Z" },
+    { url = "https://download-r2.pytorch.org/whl/rocm7.2/torchvision-0.28.0%2Brocm7.2-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:18eee3e079644e07c6d0bbec1be0d6b320df303df2e34cf57d164f931083a8c0", upload-time = "2026-07-08T12:27:03Z" },
 ]
 
 [[package]]
@@ -2420,11 +2407,10 @@ sdist = { url = "https://files.pythonhosted.org/packages/42/c2/65f13aec253100e19
 
 [[package]]
 name = "triton-rocm"
-version = "3.6.0"
+version = "3.7.1"
 source = { registry = "https://download.pytorch.org/whl/rocm7.2" }
 wheels = [
-    { url = "https://download-r2.pytorch.org/whl/triton_rocm-3.6.0-cp313-cp313-linux_x86_64.whl", upload-time = "2026-01-20T18:39:32Z" },
-    { url = "https://download-r2.pytorch.org/whl/triton_rocm-3.6.0-cp313-cp313t-linux_x86_64.whl", upload-time = "2026-01-20T18:39:32Z" },
+    { url = "https://download-r2.pytorch.org/whl/triton_rocm-3.7.1-cp313-cp313-linux_x86_64.whl", hash = "sha256:10f87eb1fc3fe4bbad89697c19a4e0cb8dff91e2610bd3c76a9f1fd18850d3f1", upload-time = "2026-06-17T17:05:37Z" },
 ]
 
 [[package]]
